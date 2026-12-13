@@ -1,0 +1,12 @@
+[
+{"id":"goblin-pro","title":"GOBLIN Pro","category":"Техника","price":12990,"isAvailable":true,"rating":4.9,"description":"Компактный помощник с продуманной эргономикой. Для тех, кто ценит функциональность."},
+{"id":"smart-lamp","title":"Smart Lamp","category":"Дом","price":2490,"isAvailable":true,"rating":4.7,"description":"Мягкий свет с регулируемой температурой и таймером для вечерних ритуалов."},
+{"id":"audio-mini","title":"Audio Mini","category":"Техника","price":4390,"isAvailable":true,"rating":4.8,"description":"Портативная колонка с чистым звучанием и корпусом, который хочется взять с собой."},
+{"id":"desk-pro","title":"Desk Pro","category":"Работа","price":3190,"isAvailable":true,"rating":4.6,"description":"Подставка для удобного и аккуратного рабочего места."},
+{"id":"clean-air","title":"Clean Air","category":"Дом","price":7990,"isAvailable":true,"rating":4.8,"description":"Тихий очиститель воздуха для дома и офиса."},
+{"id":"travel-kit","title":"Travel Kit","category":"Аксессуары","price":1890,"isAvailable":true,"rating":4.5,"description":"Компактный набор аксессуаров для поездок и ежедневных маршрутов."},
+{"id":"focus-hub","title":"Focus Hub","category":"Работа","price":5690,"isAvailable":true,"rating":4.7,"description":"Организует пространство и помогает сосредоточиться на главном."},
+{"id":"power-bank","title":"Power Bank","category":"Аксессуары","price":2990,"isAvailable":true,"rating":4.6,"description":"Запас энергии в дороге и длинный день без поиска розетки."},
+{"id":"quiet-keys","title":"Quiet Keys","category":"Работа","price":6490,"isAvailable":false,"rating":4.9,"description":"Тихая клавиатура с приятным ходом клавиш."},
+{"id":"home-clock","title":"Home Clock","category":"Дом","price":1590,"isAvailable":true,"rating":4.4,"description":"Лаконичные часы для дома, где каждая деталь на своём месте."}
+]

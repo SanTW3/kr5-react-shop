@@ -1,0 +1,2 @@
+export const formatPrice=n=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(n);
+export function validateOrder(v){const e={};if(v.name.trim().length<2)e.name='Введите имя (минимум 2 символа).';if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email.trim()))e.email='Введите корректный email.';if(!/^\d{10,15}$/.test(v.phone.replace(/\D/g,'')))e.phone='Укажите телефон из 10–15 цифр.';if(!v.agreement)e.agreement='Нужно согласие.';return e}
